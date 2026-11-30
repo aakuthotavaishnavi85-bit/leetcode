@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0283-move-zeroes](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0055-jump-game) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0877-stone-game](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/1406-stone-game-iii) |
 ## Stack
