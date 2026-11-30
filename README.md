@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0055-jump-game) |
+| [0088-merge-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/aakuthotavaishnavi85-bit/leetcode/tree/master/0455-assign-cookies) |
